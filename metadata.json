@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Luxury Salon & Spa",
+  "description": "A premium, modern landing page for a high-end salon and spa experience featuring luxury aesthetics and smooth animations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
